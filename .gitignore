@@ -1,0 +1,14 @@
+# Processing / Java
+*.class
+*.jar
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.lnk
+.vscode/
+.idea/
+
+# Build / output
+bin/
+out/
